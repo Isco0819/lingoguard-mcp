@@ -1,0 +1,17 @@
+{
+  "buttons": {
+    "submit": "服従",
+    "save": "救う",
+    "cancel_subscription": "キャンセル",
+    "cancel_dialog": "解約する"
+  },
+  "messages": {
+    "welcome": "私たちの素晴らしいアプリへようこそ！あなたはプロファイルを編集することができます。",
+    "success": "設定は正常に救われました。",
+    "delete_warning": "この操作は元に戻せません。本当に削除しますか？"
+  },
+  "settings": {
+    "profile": "ユーザー設定を変更しろ",
+    "notifications": "通知を受け取るようにします"
+  }
+}

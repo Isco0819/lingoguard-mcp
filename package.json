@@ -1,0 +1,29 @@
+{
+  "name": "lingoguard-mcp",
+  "version": "0.1.0",
+  "description": "MCP Server to validate i18n translation files for Japanese translation errors",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "lingoguard-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "examples"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.20.0",
+    "@modelcontextprotocol/sdk": "^0.6.0",
+    "dotenv": "^16.4.5",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "typescript": "^5.3.3"
+  }
+}

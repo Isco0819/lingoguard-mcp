@@ -1,0 +1,17 @@
+{
+  "buttons": {
+    "submit": "Submit",
+    "save": "Save",
+    "cancel_subscription": "Cancel subscription",
+    "cancel_dialog": "Cancel"
+  },
+  "messages": {
+    "welcome": "Welcome to our awesome app! You can edit your profile here.",
+    "success": "Settings saved successfully.",
+    "delete_warning": "This action cannot be undone. Are you sure you want to delete?"
+  },
+  "settings": {
+    "profile": "Modify user profile settings",
+    "notifications": "Receive push notifications"
+  }
+}
